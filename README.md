@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Jagdish+Shaw+%F0%9F%91%8B;Aspiring+Software+Developer;Frontend+Developer;Java+Programmer;Building+Real-World+Projects" alt="Typing animation: Hi, I'm Jagdish Shaw; Aspiring Software Developer; Frontend Developer; Java Programmer; Building Real-World Projects" /></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jagdishshaw)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jagdish%20shaw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jagdish-shaw-64695038a)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagdishshaw2003@gmail.com)
 
 </div>
@@ -39,28 +39,26 @@
 
 <div align="center">
 
-<a href="https://github.com/jagdishshaw"><img height="170" src="https://github-readme-stats.vercel.app/api?username=jagdishshaw&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=67E8F9&include_all_commits=true" alt="Jagdish Shaw's GitHub statistics: stars, commits, pull requests, and issues" /></a>
-<a href="https://github.com/jagdishshaw"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jagdishshaw&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used programming languages in Jagdish Shaw's public repositories" /></a>
-
-<a href="https://github.com/jagdishshaw"><img src="https://streak-stats.demolab.com?user=jagdishshaw&theme=transparent&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution totals, current streak, and longest streak" /></a>
+<a href="https://github.com/jagdishshaw"><img height="175" src="https://github-stats-extended.vercel.app/api?username=jagdishshaw&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=67E8F9&include_all_commits=true" alt="Jagdish Shaw's GitHub statistics: stars, commits, pull requests, and issues" /></a>
+<a href="https://github.com/jagdishshaw"><img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jagdishshaw&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used programming languages in Jagdish Shaw's public repositories" /></a>
 
 </div>
 
-> Stats and language cards are generated from publicly available GitHub repository data. Private contributions may not appear; exact totals can vary by service and cache refresh time.
+> Cards use public GitHub data and may not include private work. Numbers can differ slightly from GitHub while caches refresh.
 
 ## 🌌 Contribution Graph
 
 <div align="center">
 
-<a href="https://github.com/jagdishshaw"><img src="https://github-readme-activity-graph.vercel.app/graph?username=jagdishshaw&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=67E8F9&area=true&hide_border=true" alt="Jagdish Shaw's GitHub contribution activity graph" width="100%" /></a>
+<a href="https://gitshine.com/stats/jagdishshaw"><img src="https://gitshine.com/card/jagdishshaw?theme=dark" alt="Animated GitHub contribution graph with total contributions, streaks, stars, and top languages for Jagdish Shaw" width="100%" /></a>
 
 </div>
 
-## 🏆 GitHub Trophies
+*The contribution card updates from public GitHub data. You can always view the native [GitHub contribution graph](https://github.com/jagdishshaw) and [full profile](https://github.com/jagdishshaw) directly.*
 
 <div align="center">
 
-<a href="https://github.com/jagdishshaw"><img src="https://github-profile-trophy.vercel.app/?username=jagdishshaw&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies earned by Jagdish Shaw" width="100%" /></a>
+[![GitHub Achievements](https://img.shields.io/badge/GitHub-Achievements-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jagdishshaw?tab=achievements)
 
 </div>
 
