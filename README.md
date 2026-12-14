@@ -17,6 +17,10 @@
 - 🌱 Learning **Java, JavaScript, data structures and algorithms**, and modern web technologies.
 - 🛠️ Always curious to learn, build, and improve through real-world projects.
 
+## 🌐 Project dashboard
+
+**[Open my portfolio and project dashboard](https://portfolio-jagdish-d4id.onrender.com/projects.html)** to see a short, easy-to-understand explanation of each project, try the live websites, and open the GitHub source.
+
 ## 🧰 Tech Stack
 
 **Languages**
